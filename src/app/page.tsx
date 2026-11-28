@@ -1,6 +1,5 @@
 import Image from 'next/image'
 
-import { Button } from '@/components/Button'
 import { Card } from '@/components/Card'
 import { Container } from '@/components/Container'
 import { SocialLinks } from '@/components/SocialLinks'
@@ -88,12 +87,10 @@ function Resume() {
           <Role key={roleIndex} role={role} />
         ))}
       </ol>
-      <Button
-        href="https://paperless.kopparam.com/share/g2waQOAatG2gK7i2SjYhB9SA2Iy2WAO8tz5ARg8vxYBI8a8hmC"
-        variant="secondary"
-      >
+      {/* A plain link: next/link would try to route /cv.pdf as a page. */}
+      <a href="/cv.pdf" className="kl-button kl-button--secondary">
         Download CV
-      </Button>
+      </a>
     </section>
   )
 }
