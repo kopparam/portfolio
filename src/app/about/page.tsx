@@ -50,7 +50,7 @@ export default function About() {
               </li>
             ))}
             <li className="border-t border-stroke-hair border-line pt-4">
-              <a href="mailto:me@kkoppa.com">me@kkoppa.com</a>
+              <a href="mailto:k@kashlabs.com">k@kashlabs.com</a>
             </li>
           </ul>
         </div>
