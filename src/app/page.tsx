@@ -52,7 +52,7 @@ function Resume() {
   let resume: Array<Role> = [
     {
       company: 'Audax Financial Techology',
-      title: 'Staff Solution Architect',
+      title: 'Principal Solution Architect',
       start: '2023',
       end: {
         label: 'Present',
